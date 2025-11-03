@@ -1,5 +1,9 @@
 # FastAPI Cookie Authentication Demo
 
+> [!WARNING]  
+> This code was vibecoded in its entirety. It is provided for educational and demonstration
+> purposes only. Use at your own risk. No warranties are provided.
+
 This is a small demonstration of manual cookie-based authentication in FastAPI, implemented without third-party auth libraries. It includes both traditional username/password authentication and GitHub OAuth integration.
 
 ## Features
@@ -83,3 +87,8 @@ All backchannel requests (steps 3-4) are logged with full details including URLs
 - `main.py` — FastAPI app + middleware + routes + GitHub OAuth endpoints
 - `auth.py` — create/verify HMAC-signed session cookies
 - `templates/` — HTML templates for index, login, protected
+
+## License
+
+This project is dedicated to the public domain under the CC0 1.0 Universal Public
+Domain Dedication. See the `LICENSE` file in the repository root for the full text.
